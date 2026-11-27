@@ -4,7 +4,9 @@ Ini adalah awal paling sederhana: tanpa Flutter, tanpa Firebase, tanpa build ste
 
 ## Menjalankan
 
-Dari folder `prototype`:
+File prototipe (`index.html`, `styles.css`, `app.js`) ada di **root repository** supaya bisa langsung dipublish ke GitHub Pages dengan URL pendek.
+
+Dari root project:
 
 ```powershell
 python -m http.server 8081 --bind 127.0.0.1
@@ -15,6 +17,19 @@ Lalu buka:
 ```text
 http://localhost:8081/#/home
 ```
+
+## Publish ke GitHub Pages
+
+1. Push repository ke GitHub.
+2. Buka **Settings → Pages → Build and deployment**.
+3. Source: **Deploy from a branch**, branch `main`, folder `/(root)`, lalu Save.
+4. Buka:
+
+```text
+https://15srocates-cmd.github.io/alumni-tekbang/#/home
+```
+
+Hash routing (`#/...`) membuat semua halaman tetap bisa dibuka langsung tanpa aturan rewrite.
 
 ## Halaman
 
