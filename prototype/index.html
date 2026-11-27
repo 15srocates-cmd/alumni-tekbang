@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ikatan Alumni Tekbang — Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/home" aria-label="Beranda Ikatan Alumni Tekbang">
+      <img class="brand-logo" src="https://fpti.upi.edu/Asset/UpiFPTI.png" alt="Logo UPI FPTI" onerror="this.style.display='none'">
+      <span class="brand-divider"></span>
+      <img class="brand-logo brand-logo-dikti" src="https://fpti.upi.edu/Asset/LogoDikti.png" alt="Logo Dikti" onerror="this.style.display='none'">
+      <span class="brand-text">
+        <strong>Ikatan Alumni Tekbang</strong>
+        <span>Pendidikan Teknik Bangunan · FPTI UPI</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <span class="badge">Prototype HTML · Data dummy</span>
+      <div id="session" class="session"></div>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Navigasi utama">
+    <a href="#/home">Beranda</a>
+    <a href="#/about">Tentang</a>
+    <a href="#/news">Berita</a>
+    <a href="#/events">Agenda</a>
+    <a href="#/announcements">Pengumuman</a>
+    <a href="#/members">Alumni</a>
+    <a href="#/profile">Profil</a>
+  </nav>
+
+  <main id="app" class="container"></main>
+
+  <script src="app.js"></script>
+</body>
+</html>
